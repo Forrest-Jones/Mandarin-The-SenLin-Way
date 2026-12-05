@@ -1,58 +1,58 @@
-# Mandarin The SenLin Way — Day 75
+# Mandarin The SenLin Way — Day 76
 *Phase 2 · HSK 2 · 10 minutes*
 
-Open today’s lesson: https://forrest-jones.github.io/Mandarin-The-SenLin-Way/#/lesson/75
+Open today’s lesson: https://forrest-jones.github.io/Mandarin-The-SenLin-Way/#/lesson/76
 
 ## 1 · Warm-up (1 min)
-Tone pair of the day **4-3**: 电脑 diànnǎo — computer. Say it five times.
-Say aloud: 热 rè · 女 nǚ · 六 liù · 块 kuài
+Tone pair of the day **4-4**: 再见 zàijiàn — goodbye. Say it five times.
+Say aloud: 样 yàng · 十 shí · 什 shén · 那 nà
 
 ## 2 · Review (2½ min)
+- 服气 — fúqì — be convinced
+- 哥哥 — gēge — older brother
+- 弟弟 — dìdi — younger brother
+- 第一 — dì-yī — first
+- 哥 — gē — older brother
+- 第 — dì — (ordinal: -st, -nd)
+- 弟 — dì — younger brother
 - 本人 — běnrén — I; me
 - 本钱 — běnqián — capital (financial)
 - 本能 — běnnéng — instinct
 - 明白 — míngbai — to understand
 - 白 — bái — white
-- 千 — qiān — thousand
-- 百 — bǎi — hundred
-- 再三 — zàisān — again and again
-- 语气 — yǔqì — tone of voice
-- 一再 — yízài — repeatedly
-- 小气 — xiǎoqi — stingy
-- 两 — liǎng — two (of)
 
 ## 3 · New (3½ min)
-### 弟  dì  — younger brother
-Props: 丷 horns (horns), 弓 bow (a bow), 丨 line (a pole), 丿 slash (a whip)
-Scene: Darth Vader, in the bathroom of your workplace, wears HORNS (丷) and shoots a BOW (弓) tied to a POLE (丨) with a WHIP (丿) — YOUNGER BROTHER.
-### 第  dì  — (ordinal: -st, -nd)
-Props: ⺮ bamboo (bamboo), 弟  (弟)
-Scene: Darth Vader, in the bathroom of your workplace, hangs BAMBOO (⺮) above YOUNGER BROTHER (弟) — the FIRST, second, third… (ordinal).
-### 哥  gē  — older brother
-Props: 可 can (a thumbs-up), 可 can (a thumbs-up)
-Scene: Gandalf, outside the front door of your school, stacks a THUMBS-UP (可) on a THUMBS-UP (可) — OLDER BROTHER.
+### 妹  mèi  — younger sister
+Props: 女 woman (a bridal veil), 未 not yet (a sapling)
+Scene: Mario, in the bathroom of an airport, lifts a BRIDAL VEIL (女) beside a SAPLING (未) — YOUNGER SISTER.
+### 孩  hái  — child
+Props: 子 child (a baby rattle), 亥 pig (zodiac) (a pig mask)
+Scene: Harry Potter, in the kitchen of a hospital, shakes a BABY RATTLE (子) at a PIG MASK (亥) — a CHILD.
+### 男  nán  — male
+Props: 田 field (a rice field), 力 power (a barbell)
+Scene: Neo, in the kitchen of a temple or church, lifts a BARBELL (力) in a RICE FIELD (田) — MALE.
 
 **New words**
-- 第一 dì-yī — first
-- 弟弟 dìdi — younger brother
-- 哥哥 gēge — older brother
-- 服气 fúqì — be convinced
+- 妹妹 mèimei — younger sister
+- 孩子 háizi — child
+- 男人 nánrén — man
+- 高明 gāomíng — brilliant; wise
 
 **Deal desk (business Mandarin)**
-- 生效 shēngxiào — to come into effect
-- 终止 zhōngzhǐ — to terminate
-- 境外直接投资备案大概需要多长时间？  Jìngwài zhíjiē tóuzī bèi’àn dàgài xūyào duō cháng shíjiān?  — Roughly how long will the ODI filing take?
+- 附件 fùjiàn — schedule / attachment
+- 盖章 gàizhāng — to stamp with the company seal · In China the red company chop (公章) binds the company more than a signature.
+- 我们按签约日的汇率结算。  Wǒmen àn qiānyuē rì de huìlǜ jiésuàn.  — We settle at the exchange rate on the signing date.
 
 ## 4 · Sentences: shadow each one 3× (2 min)
-- 这是我的第一本书。  Zhè shì wǒ de dì-yī běn shū.  — This is my first book.
-- 今天是我的生日。  Jīntiān shì wǒ de shēngrì.  — Today is my birthday.
-- 她很漂亮。  Tā hěn piàoliang.  — She is very pretty.
+- 我有两个孩子。  Wǒ yǒu liǎng ge háizi.  — I have two children.
+- 我在看电视。  Wǒ zài kàn diànshì.  — I am watching TV.
+- 现在是上午。  Xiànzài shì shàngwǔ.  — It is morning now.
 
 ## 5 · Quiz (1 min)
-1. **小气** — What does it mean?  (a) a little while  (b) not have, there is not  (c) stingy  (d) there
-2. **百** — How is it pronounced?  (a) bǎi  (b) dú  (c) mǐ  (d) rì
-3. **dì** — which one is it?  (a) 弟  (b) 你  (c) 认  (d) 听
-4. **明白** — How is it pronounced?  (a) nǐ hǎo  (b) shuōmíng  (c) míngbai  (d) xīngqī
-5. **白** — What does it mean?  (a) woods  (b) white  (c) forest  (d) home / family
+1. **本人** — What does it mean?  (a) Sunday  (b) I; me  (c) primary school  (d) is not
+2. **孩** — How is it pronounced?  (a) běi  (b) chī  (c) huà  (d) hái
+3. **gāomíng** — which one is it?  (a) 工作  (b) 北京  (c) 明白  (d) 高明
+4. **男人** — How is it pronounced?  (a) xiǎoshuō  (b) diànnǎo  (c) nǚrén  (d) nánrén
+5. **服气** — What does it mean?  (a) individual  (b) restaurant, hotel  (c) be convinced  (d) make a phone call
 
-Answers: 1c 2a 3a 4c 5b
+Answers: 1b 2d 3d 4d 5c
