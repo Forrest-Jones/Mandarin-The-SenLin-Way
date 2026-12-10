@@ -1,63 +1,62 @@
-# Mandarin The SenLin Way — Day 79
+# Mandarin The SenLin Way — Day 81
 *Phase 2 · HSK 2 · 10 minutes*
 
-Open today’s lesson: https://forrest-jones.github.io/Mandarin-The-SenLin-Way/#/lesson/79
+Open today’s lesson: https://forrest-jones.github.io/Mandarin-The-SenLin-Way/#/lesson/81
 
 ## 1 · Warm-up (1 min)
-Tone pair of the day **3-5**: 我们 wǒmen — we. Say it five times.
-Say aloud: 孩 hái · 猫 māo · 男 nán · 年 nián
+Tone pair of the day **1-1**: 今天 jīntiān — today. Say it five times.
+Say aloud: 木 mù · 飞 fēi · 狗 gǒu · 个 gè
 
 ## 2 · Review (2½ min)
-- 以前 — yǐqián — before, formerly
-- 可爱 — kě'ài — cute
-- 可能 — kěnéng — maybe, possible
-- 可以 — kěyǐ — can, may
-- 要 — yào — want / will
-- 以 — yǐ — by means of
-- 可 — kě — can / may
-- 夫人 — fūrén — lady; madam
-- 大夫 — dàifu — doctor
-- 妻子 — qīzi — wife
-- 丈夫 — zhàngfu — husband
-- 妻 — qī — wife
+- 为了 — wèile — in order to
+- 认为 — rènwéi — to think, believe
+- 为什么 — wèi shénme — why
+- 问题 — wèntí — question, problem
+- 为 — wèi — for / because of
+- 题 — tí — topic / question
+- 问 — wèn — ask
+- 不得不 — bùdébù — to have no choice but
+- 以后 — yǐhòu — after; later
+- 觉得 — juéde — to feel, think
+- 知道 — zhīdào — to know
+- 得 — de — (complement) / get (dé) / must (děi)
 
 ## 3 · New (3½ min)
-### 知  zhī  — know
-Props: 矢 arrow (an arrow), 口 mouth (a giant mouth)
-Scene: Jackie Chan, outside the front door of your workplace, fires an ARROW (矢) into a GIANT MOUTH (口) — KNOW.
-### 道  dào  — way / road
-Props: 辶 walk (walking boots), 首 head (a head with hair)
-Scene: Darth Vader, in the bathroom of a stadium, follows a HEAD WITH HAIR (首) in WALKING BOOTS (辶) — the WAY; 知道 = to know.
-### 得  de  — (complement) / get (dé) / must (děi)
-Props: 彳 step (marching boots), 日 sun (a sun lamp), 一 one (a stick), 寸 inch (a ruler)
-Scene: Darth Vader, in the hallway of your school, marches in BOOTS (彳) under a SUN LAMP (日), carrying ONE STICK (一) and a RULER (寸) — GET; the “-ly” marker.
+### 因  yīn  — because
+Props: 囗 enclosure (a fence), 大 big (a giant)
+Scene: Yoda, outside the front door of a farm, locks a GIANT (大) inside a FENCE (囗) — BECAUSE.
+### 所  suǒ  — place / so
+Props: 户 household (a front door), 斤 axe (an axe)
+Scene: Superman, in the bedroom of a supermarket, chops a FRONT DOOR (户) with an AXE (斤) — a PLACE; 所以 = therefore.
+### 但  dàn  — but
+Props: 亻 person (side) (a mannequin), 旦 dawn (a horizon line)
+Scene: Darth Vader, in the bathroom of a temple or church, stands a MANNEQUIN (亻) on the HORIZON LINE (旦) — BUT.
 
 **New words**
-- 知道 zhīdào — to know
-- 觉得 juéde — to feel, think
-- 以后 yǐhòu — after; later
-- 不得不 bùdébù — to have no choice but
+- 因为 yīnwèi — because
+- 所以 suǒyǐ — therefore
+- 但是 dànshì — but
+- 不但 búdàn — not only
 
-**Pattern of the day: 得 complement** — verb + 得 + adjective
-他说得很好。  Tā shuō de hěn hǎo.  — He speaks very well.
-得 (de) attaches an adverb of manner after the verb. With an object, repeat the verb: 他说汉语说得很好.
+**Pattern of the day: 因为…所以…** — 因为 A，所以 B
+因为下雨，所以我在家。  Yīnwèi xià yǔ, suǒyǐ wǒ zài jiā.  — Because it is raining, I am at home.
+Unlike English, both halves are usually spoken: because…therefore….
 
 **Deal desk (business Mandarin)**
-- 并购 bìnggòu — mergers and acquisitions (M&A)
-- 老股转让 lǎogǔ zhuǎnràng — secondary sale of existing shares
-- 请贵方律师尽快回复我们的修改意见。  Qǐng guìfāng lǜshī jǐnkuài huífù wǒmen de xiūgǎi yìjiàn.  — Please have your counsel respond to our mark-up as soon as possible.
+- 纳斯达克 Nàsīdákè — NASDAQ
+- 回报倍数 huíbào bèishù — multiple on invested capital (MOIC)
+- 我们计划三到五年内通过上市或并购退出。  Wǒmen jìhuà sān dào wǔ nián nèi tōngguò shàngshì huò bìnggòu tuìchū.  — We plan to exit within three to five years via IPO or M&A.
 
 ## 4 · Sentences: shadow each one 3× (2 min)
-- 我不知道他叫什么。  Wǒ bù zhīdào tā jiào shénme.  — I don’t know what he is called.
-- 你觉得怎么样？  Nǐ juéde zěnmeyàng?  — What do you think?
-- 今天天气很冷。  Jīntiān tiānqì hěn lěng.  — The weather is very cold today.
-- 不客气。  Bú kèqi.  — You’re welcome.
+- 因为下雨，所以我在家。  Yīnwèi xià yǔ, suǒyǐ wǒ zài jiā.  — Because it is raining, I am at home.
+- 你为什么不来？  Nǐ wèishénme bù lái?  — Why aren’t you coming?
+- 没关系。  Méi guānxi.  — No problem.
 
 ## 5 · Quiz (1 min)
-1. **得** — What does it mean?  (a) water  (b) (complement) / get (dé) / must (děi)  (c) words / speech  (d) tree
-2. **妻** — How is it pronounced?  (a) jǐ  (b) qī  (c) qiān  (d) hàn
-3. **juéde** — which one is it?  (a) 本人  (b) 衣服  (c) 觉得  (d) 回来
-4. **可爱** — How is it pronounced?  (a) qùnián  (b) kě'ài  (c) miànzi  (d) yíhuìr
-5. **以后** — What does it mean?  (a) frequently; often  (b) after; later  (c) week  (d) to go abroad
+1. **问** — What does it mean?  (a) ask  (b) cold  (c) male  (d) speak
+2. **问题** — How is it pronounced?  (a) xiǎomāo  (b) yuèliang  (c) péngyou  (d) wèntí
+3. **yǐhòu** — which one is it?  (a) 大夫  (b) 以后  (c) 上午  (d) 女人
+4. **不得不** — How is it pronounced?  (a) kāi chē  (b) hǎo de  (c) bùdébù  (d) rénjiā
+5. **为了** — What does it mean?  (a) in order to  (b) thank you  (c) weather  (d) afternoon
 
-Answers: 1b 2b 3c 4b 5b
+Answers: 1a 2d 3b 4c 5a
