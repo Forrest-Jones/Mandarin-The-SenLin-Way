@@ -1,62 +1,63 @@
-# Mandarin The SenLin Way — Day 83
+# Mandarin The SenLin Way — Day 84
 *Phase 2 · HSK 2 · 10 minutes*
 
-Open today’s lesson: https://forrest-jones.github.io/Mandarin-The-SenLin-Way/#/lesson/83
+Open today’s lesson: https://forrest-jones.github.io/Mandarin-The-SenLin-Way/#/lesson/84
 
 ## 1 · Warm-up (1 min)
-Tone pair of the day **1-3**: 生日 shēngrì — birthday (1-4 in speech). Say it five times.
-Say aloud: 她 tā · 会 huì · 热 rè · 就 jiù
+Tone pair of the day **1-4**: 商店 shāngdiàn — shop. Say it five times.
+Say aloud: 吗 ma · 见 jiàn · 请 qǐng · 去 qù
 
 ## 2 · Review (2½ min)
+- 要是 — yàoshi — if
+- 所有 — suǒyǒu — all
+- 还是 — háishi — or; still
+- 已经 — yǐjīng — already
+- 经 — jīng — pass through
+- 已 — yǐ — already
+- 还 — hái — still, also (hái) / return (huán)
 - 可是 — kěshì — but
 - 以为 — yǐwéi — to think (mistakenly)
 - 然后 — ránhòu — then, afterwards
 - 虽然 — suīrán — although
 - 就 — jiù — then / right away
-- 然 — rán — so / thus
-- 虽 — suī — although
-- 不但 — búdàn — not only
-- 但是 — dànshì — but
-- 所以 — suǒyǐ — therefore
-- 因为 — yīnwèi — because
-- 但 — dàn — but
 
 ## 3 · New (3½ min)
-### 还  hái  — still, also (hái) / return (huán)
-Props: 辶 walk (walking boots), 不 not (a big red X)
-Scene: Harry Potter, in the kitchen of a hospital, kicks a BIG RED X (不) along in WALKING BOOTS (辶) — STILL, also.
-### 已  yǐ  — already
-Props: 已 already (a coiled snake)
-Scene: Yoda, in the bedroom of your workplace, steps over a COILED SNAKE (已) — ALREADY.
-### 经  jīng  — pass through
-Props: 纟 silk (side) (a spool of thread), 又 right hand (a rubber hand), 工 work (an I-beam)
-Scene: James Bond, outside the front door of a fire station, winds a SPOOL OF THREAD (纟) with a RUBBER HAND (又) around an I-BEAM (工) — PASS THROUGH; 已经 = already.
+### 正  zhèng  — correct / in the middle of
+Props: 正 correct (a checkmark)
+Scene: Jackie Chan, in the bathroom of a library, paints a CHECKMARK (正) — CORRECT; 正在 = in the middle of.
+### 着  zhe  — -ing (continuous)
+Props: 羊 sheep (a sheep), 目 eye (an eyeball)
+Scene: Jackie Chan, in the hallway of your school, stares with an EYEBALL (目) at a SHEEP (羊) that keeps on chewing — -ING (continuous marker).
+### 真  zhēn  — real / truly
+Props: 十 ten (a cross), 具 tool (a toolbox)
+Scene: Jackie Chan, outside the front door of a hotel, nails a CROSS (十) onto a TOOLBOX (具) — REAL, truly.
 
 **New words**
-- 已经 yǐjīng — already
-- 还是 háishi — or; still
-- 所有 suǒyǒu — all
-- 要是 yàoshi — if
+- 正在 zhèngzài — in the middle of (doing)
+- 认真 rènzhēn — serious, conscientious
+- 真正 zhēnzhèng — real; true
+- 正好 zhènghǎo — just right
 
-**Pattern of the day: 已经…了** — 已经 + verb + 了
-他已经回家了。  Tā yǐjīng huí jiā le.  — He has already gone home.
-已经 pairs with 了 to say something is already done.
+**Pattern of the day: 正在 continuous** — Subject + 正在 + verb (+ 呢)
+我正在吃饭。  Wǒ zhèngzài chī fàn.  — I am eating right now.
+在 or 正在 before the verb marks an action in progress. 着 after the verb marks a continuing state.
 
 **Deal desk (business Mandarin)**
-- 分配 fēnpèi — distribution
-- 减持 jiǎnchí — to reduce a holding / sell down
-- 我敬您一杯，感谢您的信任和支持。  Wǒ jìng nín yì bēi, gǎnxiè nín de xìnrèn hé zhīchí.  — A toast to you, with thanks for your trust and support.
+- 关系 guānxi — relationships / connections
+- 饭局 fànjú — business dinner
+- 合作愉快，以后常来往！  Hézuò yúkuài, yǐhòu cháng láiwǎng!  — To a happy partnership; let’s stay in close touch!
 
 ## 4 · Sentences: shadow each one 3× (2 min)
-- 他已经回家了。  Tā yǐjīng huí jiā le.  — He has already gone home.
-- 我有一个儿子。  Wǒ yǒu yí ge érzi.  — I have a son.
-- 谢谢你！  Xièxie nǐ!  — Thank you!
+- 我正在吃饭。  Wǒ zhèngzài chī fàn.  — I am eating right now.
+- 他真的来了。  Tā zhēn de lái le.  — He really came.
+- 我们学习汉语。  Wǒmen xuéxí Hànyǔ.  — We study Chinese.
+- 我们的学校很大。  Wǒmen de xuéxiào hěn dà.  — Our school is very big.
 
 ## 5 · Quiz (1 min)
-1. **所有** — What does it mean?  (a) all  (b) older brother  (c) shadow  (d) or; still
-2. **已经** — How is it pronounced?  (a) shāngdiàn  (b) kěnéng  (c) yǐjīng  (d) zàijiàn
-3. **ránhòu** — which one is it?  (a) 起来  (b) 因为  (c) 然后  (d) 什么
-4. **经** — How is it pronounced?  (a) jīng  (b) cài  (c) yàng  (d) mù
-5. **所以** — What does it mean?  (a) to take off (plane)  (b) Chinese character  (c) to rain  (d) therefore
+1. **着** — What does it mean?  (a) dog  (b) -ing (continuous)  (c) know  (d) that
+2. **已经** — How is it pronounced?  (a) zěnme  (b) yǐjīng  (c) zhèyàng  (d) kànjiàn
+3. **kěshì** — which one is it?  (a) 看不起  (b) 妈妈  (c) 可是  (d) 个子
+4. **然后** — How is it pronounced?  (a) nàxiē  (b) yǐzi  (c) jīhuì  (d) ránhòu
+5. **所有** — What does it mean?  (a) read a book  (b) Chinese character  (c) all  (d) one (of)
 
-Answers: 1a 2c 3c 4a 5d
+Answers: 1b 2b 3c 4d 5c
