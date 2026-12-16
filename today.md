@@ -1,58 +1,64 @@
-# Mandarin The SenLin Way — Day 86
+# Mandarin The SenLin Way — Day 87
 *Phase 2 · HSK 2 · 10 minutes*
 
-Open today’s lesson: https://forrest-jones.github.io/Mandarin-The-SenLin-Way/#/lesson/86
+Open today’s lesson: https://forrest-jones.github.io/Mandarin-The-SenLin-Way/#/lesson/87
 
 ## 1 · Warm-up (1 min)
-Tone pair of the day **2-2**: 同学 tóngxué — classmate. Say it five times.
-Say aloud: 一 yī · 先 xiān · 做 zuò · 姐 jiě
+Tone pair of the day **2-3**: 苹果 píngguǒ — apple. Say it five times.
+Say aloud: 七 qī · 十 shí · 块 kuài · 店 diàn
 
 ## 2 · Review (2½ min)
+- 知识 — zhīshi — knowledge
+- 从来 — cónglái — ever; always
+- 一次 — yí cì — once
+- 每天 — měi tiān — every day
+- 从 — cóng — from / follow
+- 次 — cì — time / occasion
+- 每 — měi — every
 - 正常 — zhèngcháng — normal
 - 最后 — zuìhòu — finally, last
 - 经常 — jīngcháng — often
 - 非常 — fēicháng — extremely
 - 常 — cháng — often / usual
-- 非 — fēi — not / wrong
-- 最 — zuì — most
-- 正好 — zhènghǎo — just right
-- 真正 — zhēnzhèng — real; true
-- 认真 — rènzhēn — serious, conscientious
-- 正在 — zhèngzài — in the middle of (doing)
-- 真 — zhēn — real / truly
 
 ## 3 · New (3½ min)
-### 每  měi  — every
-Props: 人 person (a person), 母 mother (a mother’s apron)
-Scene: Mario, in the bedroom of an airport, stands a PERSON (人) over a MOTHER’S APRON (母) — EVERY.
-### 次  cì  — time / occasion
-Props: 冫 ice (ice cubes), 欠 yawn (a yawning face)
-Scene: Cinderella, in the bathroom of your workplace, drops ICE CUBES (冫) into a YAWNING FACE (欠) — one more TIME.
-### 从  cóng  — from / follow
-Props: 人 person (a person), 人 person (a person)
-Scene: Cinderella, in the kitchen of a police station, walks one PERSON (人) behind another PERSON (人) — FROM, follow.
+### 到  dào  — arrive / to
+Props: 至 reach (a landing arrow), 刂 knife (side) (a sword)
+Scene: Darth Vader, in the bathroom of a stadium, plants a LANDING ARROW (至) beside a SWORD (刂) — ARRIVE.
+### 过  guò  — pass / cross
+Props: 辶 walk (walking boots), 寸 inch (a ruler)
+Scene: Gandalf, in the bathroom of a supermarket, steps in WALKING BOOTS (辶) over a RULER (寸) — PASS, cross (experience marker).
+### 进  jìn  — enter
+Props: 辶 walk (walking boots), 井 well (a well)
+Scene: James Bond, in the bathroom of a farm, marches in WALKING BOOTS (辶) into a WELL (井) — ENTER.
 
 **New words**
-- 每天 měi tiān — every day
-- 一次 yí cì — once
-- 从来 cónglái — ever; always
-- 知识 zhīshi — knowledge
+- 进来 jìnlai — come in
+- 得到 dédào — to obtain
+- 过去 guòqù — the past; to go over
+- 经过 jīngguò — to pass; through
+
+**Pattern of the day: 过 experience** — verb + 过
+你去过中国吗？  Nǐ qùguo Zhōngguó ma?  — Have you ever been to China?
+过 = have had the experience of. Negate with 没…过: 我没去过.
 
 **Deal desk (business Mandarin)**
-- 干杯 gānbēi — cheers (bottoms up)
-- 白酒 báijiǔ — Chinese liquor
-- 先做朋友，再做生意。  Xiān zuò péngyou, zài zuò shēngyi.  — Friends first, business second.
+- 随意 suíyì — as you like (not bottoms up) · Say 我随意 to sip rather than drain the glass.
+- 主宾 zhǔbīn — guest of honour · Seated facing the door, to the host’s right.
+- 三千万美元，大约两亿一千万人民币。  Sānqiān wàn měiyuán, dàyuē liǎng yì yìqiān wàn rénmínbì.  — Thirty million dollars, roughly 210 million RMB.
 
 ## 4 · Sentences: shadow each one 3× (2 min)
-- 你从哪儿来？  Nǐ cóng nǎr lái?  — Where do you come from?
-- 他会开车。  Tā huì kāi chē.  — He can drive.
-- 我也是学生。  Wǒ yě shì xuésheng.  — I am also a student.
+- 我可以进来吗？  Wǒ kěyǐ jìnlai ma?  — May I come in?
+- 我到北京了。  Wǒ dào Běijīng le.  — I have arrived in Beijing.
+- 你去过中国吗？  Nǐ qùguo Zhōngguó ma?  — Have you ever been to China?
+- 很高兴认识你。  Hěn gāoxìng rènshi nǐ.  — Nice to meet you.
+- 我坐飞机去中国。  Wǒ zuò fēijī qù Zhōngguó.  — I am flying to China.
 
 ## 5 · Quiz (1 min)
-1. **最** — What does it mean?  (a) now / today  (b) way / road  (c) most  (d) love
-2. **从** — How is it pronounced?  (a) fēi  (b) yīn  (c) cóng  (d) yǐ
-3. **zhīshi** — which one is it?  (a) 起来  (b) 开车  (c) 知识  (d) 去年
-4. **一次** — How is it pronounced?  (a) kàn shū  (b) yí cì  (c) jīngcháng  (d) zhuōzi
-5. **真正** — What does it mean?  (a) to sleep  (b) I; me  (c) real; true  (d) amazing
+1. **一次** — What does it mean?  (a) those  (b) Chinese character  (c) once  (d) movie
+2. **从来** — How is it pronounced?  (a) dàbuliǎo  (b) cónglái  (c) bùdébù  (d) běnlái
+3. **cì** — which one is it?  (a) 他  (b) 六  (c) 打  (d) 次
+4. **非常** — How is it pronounced?  (a) fēicháng  (b) hǎo de  (c) rènzhēn  (d) jīngcháng
+5. **经过** — What does it mean?  (a) to know (a person), recognize  (b) to pass; through  (c) amazing  (d) period; phase
 
-Answers: 1c 2c 3c 4b 5c
+Answers: 1c 2b 3d 4a 5b
