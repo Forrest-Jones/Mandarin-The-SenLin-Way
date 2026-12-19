@@ -1,61 +1,63 @@
-# Mandarin The SenLin Way — Day 89
+# Mandarin The SenLin Way — Day 90
 *Phase 2 · HSK 2 · 10 minutes*
 
-Open today’s lesson: https://forrest-jones.github.io/Mandarin-The-SenLin-Way/#/lesson/89
+Open today’s lesson: https://forrest-jones.github.io/Mandarin-The-SenLin-Way/#/lesson/90
 
 ## 1 · Warm-up (1 min)
-Tone pair of the day **3-1**: 老师 lǎoshī — teacher. Say it five times.
-Say aloud: 师 shī · 每 měi · 会 huì · 能 néng
+Tone pair of the day **3-2**: 北京 Běijīng — try 我们 wǒmen — we (3-5). Say it five times.
+Say aloud: 妈 mā · 得 de · 电 diàn · 但 dàn
 
 ## 2 · Review (2½ min)
+- 常常 — chángcháng — often
+- 以下 — yǐxià — below; the following
+- 最近 — zuìjìn — recently
+- 走路 — zǒulù — to walk
+- 近 — jìn — near
+- 远 — yuǎn — far
+- 路 — lù — road
 - 以上 — yǐshàng — above; over
 - 最好 — zuìhǎo — had better
 - 不过 — búguò — but; however
 - 跑步 — pǎobù — to jog
 - 步 — bù — step
-- 跑 — pǎo — run
-- 走 — zǒu — walk / leave
-- 经过 — jīngguò — to pass; through
-- 过去 — guòqù — the past; to go over
-- 得到 — dédào — to obtain
-- 进来 — jìnlai — come in
-- 进 — jìn — enter
 
 ## 3 · New (3½ min)
-### 路  lù  — road
-Props: ⻊ foot (side) (a footprint), 夂 go (a walking stick), 口 mouth (a giant mouth)
-Scene: Luke Skywalker, in the bathroom of your grandparents’ house, follows a FOOTPRINT (⻊) with a WALKING STICK (夂) to a GIANT MOUTH (口) — a ROAD.
-### 远  yuǎn  — far
-Props: 辶 walk (walking boots), 元 coin (a coin)
-Scene: Yoda, in the bedroom of a swimming pool, carries a COIN (元) in WALKING BOOTS (辶) for miles — FAR.
-### 近  jìn  — near
-Props: 辶 walk (walking boots), 斤 axe (an axe)
-Scene: James Bond, in the bathroom of a farm, rests WALKING BOOTS (辶) beside an AXE (斤) — NEAR.
+### 离  lí  — leave / from
+Props: 亠 lid (top) (a top hat), 凶 bad luck (a bear trap), 冂 border (a doorframe), 厶 private (a nose)
+Scene: Luke Skywalker, in the kitchen of your workplace, drops a TOP HAT (亠) into a BEAR TRAP (凶) under a DOORFRAME (冂) with a NOSE (厶) — LEAVE, distance from.
+### 外  wài  — outside
+Props: 夕 evening (a lantern), 卜 divination (a fortune stick)
+Scene: Wonder Woman, in the bathroom of a hospital, hangs a LANTERN (夕) on a FORTUNE STICK (卜) — OUTSIDE.
+### 旁  páng  — side
+Props: 立 stand (a podium), 冖 cover (a lid), 方 square (a square tile)
+Scene: Pikachu, in the kitchen of a gym, stands on a PODIUM (立) under a LID (冖) on a SQUARE TILE (方) — the SIDE.
 
 **New words**
-- 走路 zǒulù — to walk
-- 最近 zuìjìn — recently
-- 以下 yǐxià — below; the following
-- 常常 chángcháng — often
+- 外面 wàimiàn — outside
+- 离开 líkāi — to leave
+- 国外 guówài — abroad
+- 以外 yǐwài — beyond; except
 
-**Pattern of the day: 每…都…** — 每 + measure + noun + 都 + verb
-我每天都跑步。  Wǒ měi tiān dōu pǎobù.  — I jog every day.
-每 loves to be followed by 都 before the verb.
+**Pattern of the day: 离 distance** — A + 离 + B + 远 / 近
+学校离我家很近。  Xuéxiào lí wǒ jiā hěn jìn.  — The school is very near my home.
+离 measures distance between two places; 从 (from) is for movement.
 
 **Deal desk (business Mandarin)**
-- 长期合作 chángqī hézuò — long-term cooperation
-- 朋友 péngyou — friend · 先做朋友，再做生意: be friends first, then do business.
-- 王总您好，附件是今天的会议纪要，请您确认。  Wáng zǒng nín hǎo, fùjiàn shì jīntiān de huìyì jìyào, qǐng nín quèrèn.  — Hello Mr Wang, attached are today’s minutes, please confirm.
+- 万 wàn — ten thousand · 一百万 = 1,000,000. Think in units of 万.
+- 亿 yì — hundred million · 十亿 = 1 billion; 一千亿 = 100 billion.
+- 方便的话，我们下周三北京时间上午十点开个视频会议？  Fāngbiàn de huà, wǒmen xià zhōusān Běijīng shíjiān shàngwǔ shí diǎn kāi ge shìpín huìyì?  — If convenient, a video call next Wednesday at 10 a.m. Beijing time?
 
 ## 4 · Sentences: shadow each one 3× (2 min)
-- 他真的来了。  Tā zhēn de lái le.  — He really came.
-- 我坐出租车去。  Wǒ zuò chūzūchē qù.  — I am going by taxi.
+- 学校离我家很近。  Xuéxiào lí wǒ jiā hěn jìn.  — The school is very close to my home.
+- 医院离这儿远吗？  Yīyuàn lí zhèr yuǎn ma?  — Is the hospital far from here?
+- 那是我的。  Nà shì wǒ de.  — That is mine.
+- 这不是我们的。  Zhè bú shì wǒmen de.  — This is not ours.
 
 ## 5 · Quiz (1 min)
-1. **远** — What does it mean?  (a) do / make (工作)  (b) far  (c) west  (d) sleep
-2. **近** — How is it pronounced?  (a) māo  (b) bù  (c) guān  (d) jìn
-3. **yǐxià** — which one is it?  (a) 以下  (b) 上午  (c) 男人  (d) 这样
-4. **最好** — How is it pronounced?  (a) xīngqī  (b) shíqī  (c) shēngrì  (d) zuìhǎo
-5. **过去** — What does it mean?  (a) to drive  (b) a bit, briefly  (c) normal  (d) the past; to go over
+1. **不过** — What does it mean?  (a) but; however  (b) to look down on  (c) clothes  (d) therefore
+2. **以外** — How is it pronounced?  (a) miànduì  (b) yǐxià  (c) yíhuìr  (d) yǐwài
+3. **zuìjìn** — which one is it?  (a) 跑步  (b) 小说  (c) 好的  (d) 最近
+4. **离** — How is it pronounced?  (a) lí  (b) qián  (c) gǒu  (d) èr
+5. **常常** — What does it mean?  (a) honor; reputation  (b) often  (c) small change  (d) instinct
 
-Answers: 1b 2d 3a 4d 5d
+Answers: 1a 2d 3d 4a 5b
