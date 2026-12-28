@@ -1,64 +1,58 @@
-# Mandarin The SenLin Way — Day 98
+# Mandarin The SenLin Way — Day 99
 *Phase 2 · HSK 2 · 10 minutes*
 
-Open today’s lesson: https://forrest-jones.github.io/Mandarin-The-SenLin-Way/#/lesson/98
+Open today’s lesson: https://forrest-jones.github.io/Mandarin-The-SenLin-Way/#/lesson/99
 
 ## 1 · Warm-up (1 min)
-Tone pair of the day **2-5**: 朋友 péngyou — friend. Say it five times.
-Say aloud: 写 xiě · 七 qī · 她 tā · 先 xiān
+Tone pair of the day **3-5**: 我们 wǒmen — we. Say it five times.
+Say aloud: 脑 nǎo · 是 shì · 找 zhǎo · 客 kè
 
 ## 2 · Review (2½ min)
+- 从前 — cóngqián — formerly, once upon a time
+- 常识 — chángshí — common sense
+- 不然 — bùrán — otherwise
+- 不见得 — bújiànde — not necessarily
+- 帮 — bāng — help
+- 等 — děng — wait
+- 找 — zhǎo — look for
 - 不得了 — bùdéliǎo — extremely; terrible
 - 做生意 — zuòshēngyì — to do business
 - 果然 — guǒrán — really; sure enough
 - 日常 — rìcháng — daily
 - 送 — sòng — send / give
-- 给 — gěi — give
-- 让 — ràng — let / allow
-- 意见 — yìjiàn — opinion
-- 同情 — tóngqíng — to sympathize
-- 告诉 — gàosu — to tell
-- 希望 — xīwàng — to hope
-- 诉 — sù — tell / complain
 
 ## 3 · New (3½ min)
-### 找  zhǎo  — look for
-Props: 扌 hand (side) (a glove), 戈 spear (a spear)
-Scene: Jackie Chan, in the bedroom of a stadium, sweeps a SPEAR (戈) under the bed with a GLOVE (扌) — LOOK FOR.
-### 等  děng  — wait
-Props: ⺮ bamboo (bamboo), 寺 temple (a temple bell)
-Scene: Darth Vader, in the bedroom of a library, rings a TEMPLE BELL (寺) under BAMBOO (⺮) — WAIT.
-### 帮  bāng  — help
-Props: 丰 abundant (a bushy plant), 阝 city (a city gate), 巾 cloth (a towel)
-Scene: Batman, outside the front door of a gym, waves a BUSHY PLANT (丰) at the CITY GATE (阝) with a TOWEL (巾) — HELP.
+### 助  zhù  — assist
+Props: 且 shelf (a shelf), 力 power (a barbell)
+Scene: Jackie Chan, in the bathroom of your grandparents’ house, lifts a SHELF (且) with a BARBELL (力) — ASSIST; 帮助 = help.
+### 始  shǐ  — begin
+Props: 女 woman (a bridal veil), 厶 private (a nose), 口 mouth (a giant mouth)
+Scene: Sherlock Holmes, in the bedroom of your workplace, lifts a BRIDAL VEIL (女) from a NOSE (厶) and a GIANT MOUTH (口) — BEGIN (开始).
+### 准  zhǔn  — accurate
+Props: 冫 ice (ice cubes), 隹 bird (a fat sparrow)
+Scene: Jackie Chan, in the bedroom of a bakery, balances ICE CUBES (冫) on a FAT SPARROW (隹) — ACCURATE; 准备 = prepare.
 
 **New words**
-- 不见得 bújiànde — not necessarily
-- 不然 bùrán — otherwise
-- 常识 chángshí — common sense
-- 从前 cóngqián — formerly, once upon a time
-
-**Pattern of the day: verb + 一下** — verb + 一下
-请等一下。  Qǐng děng yíxià.  — Please wait a moment.
-一下 softens a request: “for a sec”. Doubling the verb does the same: 等等, 看看.
+- 帮助 bāngzhù — to help
+- 开始 kāishǐ — to begin
+- 准时 zhǔnshí — punctual
+- 从事 cóngshì — to be engaged in
 
 **Deal desk (business Mandarin)**
-- 跟进 gēnjìn — to follow up
-- 对接 duìjiē — to liaise / connect with a counterpart
-- 您有兴趣做我们的基石投资者吗？  Nín yǒu xìngqù zuò wǒmen de jīshí tóuzīzhě ma?  — Would you be interested in anchoring the fund?
+- 落实 luòshí — to implement / nail down
+- 推进 tuījìn — to push forward
+- 这个项目我们很感兴趣，想进一步了解。  Zhège xiàngmù wǒmen hěn gǎn xìngqù, xiǎng jìnyíbù liǎojiě.  — We are very interested in this deal and would like to learn more.
 
 ## 4 · Sentences: shadow each one 3× (2 min)
-- 他在外面等你。  Tā zài wàimiàn děng nǐ.  — He is waiting for you outside.
-- 你在找什么？  Nǐ zài zhǎo shénme?  — What are you looking for?
-- 请等一下。  Qǐng děng yíxià.  — Please wait a moment.
-- 你好！  Nǐ hǎo!  — Hello!
-- 医院离这儿远吗？  Yīyuàn lí zhèr yuǎn ma?  — Is the hospital far from here?
+- 你能帮助我吗？  Nǐ néng bāngzhù wǒ ma?  — Can you help me?
+- 我们的学校很大。  Wǒmen de xuéxiào hěn dà.  — Our school is very big.
+- 这个杯子是我的。  Zhè ge bēizi shì wǒ de.  — This cup is mine.
 
 ## 5 · Quiz (1 min)
-1. **不然** — What does it mean?  (a) therefore  (b) hospital  (c) otherwise  (d) shadow
-2. **告诉** — How is it pronounced?  (a) yǐwài  (b) gàosu  (c) zuìjìn  (d) shuǐguǒ
-3. **xīwàng** — which one is it?  (a) 再三  (b) 希望  (c) 妈妈  (d) 北京
-4. **果然** — How is it pronounced?  (a) xiǎogǒu  (b) guǒrán  (c) nánrén  (d) dànshì
-5. **日常** — What does it mean?  (a) originally  (b) to appear  (c) daily  (d) computer
+1. **助** — What does it mean?  (a) connect / system  (b) assist  (c) now / today  (d) behind / after
+2. **帮助** — How is it pronounced?  (a) méi guānxi  (b) qùnián  (c) bāngzhù  (d) bùdéliǎo
+3. **zhǔnshí** — which one is it?  (a) 学习  (b) 看来  (c) 昨天  (d) 准时
+4. **从前** — How is it pronounced?  (a) shénme  (b) shēngyi  (c) cóngqián  (d) wèile
+5. **从事** — What does it mean?  (a) get up  (b) to hope  (c) to be engaged in  (d) beside
 
-Answers: 1c 2b 3b 4b 5c
+Answers: 1b 2c 3d 4c 5c
