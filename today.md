@@ -1,58 +1,64 @@
-# Mandarin The SenLin Way — Day 100
+# Mandarin The SenLin Way — Day 101
 *Phase 2 · HSK 2 · 10 minutes*
 
-Open today’s lesson: https://forrest-jones.github.io/Mandarin-The-SenLin-Way/#/lesson/100
+Open today’s lesson: https://forrest-jones.github.io/Mandarin-The-SenLin-Way/#/lesson/101
 
 ## 1 · Warm-up (1 min)
-Tone pair of the day **4-5**: 爸爸 bàba — dad. Say it five times.
-Say aloud: 会 huì · 完 wán · 意 yì · 不 bù
+Tone pair of the day **1-1**: 今天 jīntiān — today. Say it five times.
+Say aloud: 饭 fàn · 从 cóng · 右 yòu · 水 shuǐ
 
 ## 2 · Review (2½ min)
+- 过期 — guòqī — to expire
+- 过分 — guòfèn — excessive
+- 休息 — xiūxi — to rest
+- 准备 — zhǔnbèi — to prepare
+- 息 — xī — breath / rest
+- 休 — xiū — rest
+- 备 — bèi — prepare
 - 从事 — cóngshì — to be engaged in
 - 准时 — zhǔnshí — punctual
 - 开始 — kāishǐ — to begin
 - 帮助 — bāngzhù — to help
 - 准 — zhǔn — accurate
-- 始 — shǐ — begin
-- 助 — zhù — assist
-- 从前 — cóngqián — formerly, once upon a time
-- 常识 — chángshí — common sense
-- 不然 — bùrán — otherwise
-- 不见得 — bújiànde — not necessarily
-- 帮 — bāng — help
 
 ## 3 · New (3½ min)
-### 备  bèi  — prepare
-Props: 夂 go (a walking stick), 田 field (a rice field)
-Scene: Batman, in the bathroom of an airport, plants a WALKING STICK (夂) in a RICE FIELD (田) — PREPARE.
-### 休  xiū  — rest
-Props: 亻 person (side) (a mannequin), 木 tree (a tree)
-Scene: Xena, outside the front door of a museum, leans a MANNEQUIN (亻) against a TREE (木) — REST.
-### 息  xī  — breath / rest
-Props: 自 self (a selfie stick), 心 heart (a heart pillow)
-Scene: Xena, outside the front door of your workplace, rests a SELFIE STICK (自) on a HEART PILLOW (心) — BREATH; 休息 = rest.
+### 忙  máng  — busy
+Props: 忄 heart (side) (a heart locket), 亡 perish (a tombstone)
+Scene: Mario, in the kitchen of a gym, drops a HEART LOCKET (忄) beside a TOMBSTONE (亡) — BUSY to death.
+### 累  lèi  — tired
+Props: 田 field (a rice field), 糸 silk (silk thread)
+Scene: Luke Skywalker, in the bathroom of an airport, drags a RICE FIELD (田) by SILK THREAD (糸) — TIRED.
+### 快  kuài  — fast
+Props: 忄 heart (side) (a heart locket), 夬 archer (an archer’s ring)
+Scene: Kermit, in the bathroom of a courthouse, flicks a HEART LOCKET (忄) with an ARCHER’S RING (夬) — FAST.
 
 **New words**
-- 准备 zhǔnbèi — to prepare
-- 休息 xiūxi — to rest
-- 过分 guòfèn — excessive
-- 过期 guòqī — to expire
+- 帮忙 bāngmáng — to help
+- 话题 huàtí — topic
+- 经商 jīngshāng — to do business
+- 看望 kànwàng — to visit
+
+**Pattern of the day: 虽然…但是…** — 虽然 A，但是 B
+虽然很累，但是我很高兴。  Suīrán hěn lèi, dànshì wǒ hěn gāoxìng.  — Although I am tired, I am happy.
+Same pairing habit: although…but… is correct Chinese, not a double conjunction.
 
 **Deal desk (business Mandarin)**
-- 尽快 jǐnkuài — as soon as possible
-- 确认 quèrèn — to confirm
-- 这一轮谁领投？我们可以考虑跟投。  Zhè yì lún shéi lǐngtóu? Wǒmen kěyǐ kǎolǜ gēntóu.  — Who is leading this round? We could consider following.
+- 附件 fùjiàn — attachment
+- 时间表 shíjiānbiǎo — timeline
+- 请先签保密协议，然后我们发商业计划书。  Qǐng xiān qiān bǎomì xiéyì, ránhòu wǒmen fā shāngyè jìhuàshū.  — Please sign the NDA first, then we will send the business plan.
 
 ## 4 · Sentences: shadow each one 3× (2 min)
-- 你准备好了吗？  Nǐ zhǔnbèi hǎo le ma?  — Are you ready?
-- 他们明天来我家。  Tāmen míngtiān lái wǒ jiā.  — They are coming to my home tomorrow.
-- 学校离我家很近。  Xuéxiào lí wǒ jiā hěn jìn.  — The school is very close to my home.
+- 虽然很累，但是我很高兴。  Suīrán hěn lèi, dànshì wǒ hěn gāoxìng.  — Although I am tired, I am happy.
+- 你太累了，休息一下吧。  Nǐ tài lèi le, xiūxi yíxià ba.  — You are too tired; take a rest.
+- 我今天很忙。  Wǒ jīntiān hěn máng.  — I am very busy today.
+- 你想喝茶吗？  Nǐ xiǎng hē chá ma?  — Do you want to drink tea?
+- 中午我在家吃饭。  Zhōngwǔ wǒ zài jiā chī fàn.  — At noon I eat at home.
 
 ## 5 · Quiz (1 min)
-1. **常识** — What does it mean?  (a) before, formerly  (b) last year  (c) common sense  (d) therefore
-2. **准时** — How is it pronounced?  (a) fángdōng  (b) zhǔnshí  (c) zhǔnbèi  (d) déyì
-3. **kāishǐ** — which one is it?  (a) 开明  (b) 开始  (c) 国家  (d) 下面
-4. **帮** — How is it pronounced?  (a) bāng  (b) yǒu  (c) lěng  (d) fēi
-5. **不然** — What does it mean?  (a) maybe, possible  (b) opposite side  (c) otherwise  (d) a little while
+1. **息** — What does it mean?  (a) sky / day  (b) breath / rest  (c) real / truly  (d) and
+2. **从事** — How is it pronounced?  (a) háishi  (b) cóngshì  (c) kāishǐ  (d) duōme
+3. **zhǔnshí** — which one is it?  (a) 后来  (b) 准时  (c) 个子  (d) 时期
+4. **准备** — How is it pronounced?  (a) duìbuqǐ  (b) érzi  (c) zhǔnbèi  (d) fēnzhōng
+5. **过分** — What does it mean?  (a) beside  (b) excessive  (c) ever; always  (d) life
 
-Answers: 1c 2b 3b 4a 5c
+Answers: 1b 2b 3b 4c 5b
