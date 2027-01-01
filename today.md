@@ -1,60 +1,64 @@
-# Mandarin The SenLin Way — Day 102
+# Mandarin The SenLin Way — Day 103
 *Phase 2 · HSK 2 · 10 minutes*
 
-Open today’s lesson: https://forrest-jones.github.io/Mandarin-The-SenLin-Way/#/lesson/102
+Open today’s lesson: https://forrest-jones.github.io/Mandarin-The-SenLin-Way/#/lesson/103
 
 ## 1 · Warm-up (1 min)
-Tone pair of the day **1-2**: 中国 Zhōngguó — China. Say it five times.
-Say aloud: 杯 bēi · 道 dào · 走 zǒu · 远 yuǎn
+Tone pair of the day **1-3**: 生日 shēngrì — birthday (1-4 in speech). Say it five times.
+Say aloud: 少 shǎo · 猫 māo · 真 zhēn · 期 qī
 
 ## 2 · Review (2½ min)
+- 期间 — qījiān — period, during
+- 可见 — kějiàn — it can be seen that
+- 笑话 — xiàohua — joke
+- 快乐 — kuàilè — happy
+- 笑 — xiào — laugh
+- 乐 — lè — happy / music
+- 慢 — màn — slow
 - 看望 — kànwàng — to visit
 - 经商 — jīngshāng — to do business
 - 话题 — huàtí — topic
 - 帮忙 — bāngmáng — to help
 - 快 — kuài — fast
-- 累 — lèi — tired
-- 忙 — máng — busy
-- 过期 — guòqī — to expire
-- 过分 — guòfèn — excessive
-- 休息 — xiūxi — to rest
-- 准备 — zhǔnbèi — to prepare
-- 息 — xī — breath / rest
 
 ## 3 · New (3½ min)
-### 慢  màn  — slow
-Props: 忄 heart (side) (a heart locket), 曼 graceful (a long silk scarf)
-Scene: Mario, in the bathroom of a temple or church, trails a HEART LOCKET (忄) on a LONG SILK SCARF (曼) — SLOW.
-### 乐  lè  — happy / music
-Props: 乐 music (a music box)
-Scene: Luke Skywalker, in the bathroom of your school, opens a MUSIC BOX (乐) — HAPPY; 快乐 = joyful.
-### 笑  xiào  — laugh
-Props: ⺮ bamboo (bamboo), 夭 young (a cartwheeling kid)
-Scene: Xena, in the bathroom of a beach house, shakes BAMBOO (⺮) over a CARTWHEELING KID (夭) — LAUGH.
+### 玩  wán  — play
+Props: 王 king (a crown), 元 coin (a coin)
+Scene: Wonder Woman, in the kitchen of a temple or church, flips a COIN (元) wearing a CROWN (王) — PLAY.
+### 唱  chàng  — sing
+Props: 口 mouth (a giant mouth), 日 sun (a sun lamp), 日 sun (a sun lamp)
+Scene: Charlie Chaplin, in the bathroom of a gym, sings through a GIANT MOUTH (口) at two SUN LAMPS (日日) — SING.
+### 歌  gē  — song
+Props: 可 can (a thumbs-up), 可 can (a thumbs-up), 欠 yawn (a yawning face)
+Scene: Gandalf, outside the front door of your school, gives two THUMBS-UP (可可) to a YAWNING FACE (欠) — a SONG.
 
 **New words**
-- 快乐 kuàilè — happy
-- 笑话 xiàohua — joke
-- 可见 kějiàn — it can be seen that
-- 期间 qījiān — period, during
+- 唱歌 chànggē — to sing
+- 开玩笑 kāi wánxiào — to joke
+- 人事 rénshì — personnel, HR
+- 事先 shìxiān — in advance
+
+**Pattern of the day: 最 superlative** — 最 + adjective
+这是我最喜欢的歌。  Zhè shì wǒ zuì xǐhuan de gē.  — This is my favourite song.
+最 before an adjective or a feeling verb makes the superlative.
 
 **Deal desk (business Mandarin)**
-- 微信 Wēixìn — WeChat · Business happens on WeChat, not email. Add contacts at the first meeting.
-- 视频会议 shìpín huìyì — video call
-- 我们的报价是投前估值两亿美元，投资三千万美元。  Wǒmen de bàojià shì tóuqián gūzhí liǎng yì měiyuán, tóuzī sānqiān wàn měiyuán.  — Our offer is a pre-money valuation of 200 million US dollars, with an investment of 30 million US dollars.
+- 时差 shíchā — time difference
+- 董事长 dǒngshìzhǎng — chairman of the board · Address as 王董 (Wáng dǒng) after the surname.
+- 一倍不参与分配的优先清算权是我们的底线。  Yí bèi bù cānyù fēnpèi de yōuxiān qīngsuànquán shì wǒmen de dǐxiàn.  — A one-times non-participating liquidation preference is our bottom line.
 
 ## 4 · Sentences: shadow each one 3× (2 min)
-- 请说慢一点儿。  Qǐng shuō màn yìdiǎnr.  — Please speak a little slower.
-- 生日快乐！  Shēngrì kuàilè!  — Happy birthday!
-- 她笑了。  Tā xiào le.  — She laughed.
-- 我坐出租车去。  Wǒ zuò chūzūchē qù.  — I am going by taxi.
-- 请进！  Qǐng jìn!  — Please come in!
+- 孩子们在外面玩。  Háizimen zài wàimiàn wán.  — The children are playing outside.
+- 这是我最喜欢的歌。  Zhè shì wǒ zuì xǐhuan de gē.  — This is my favourite song.
+- 我在开玩笑。  Wǒ zài kāi wánxiào.  — I'm joking.
+- 那是谁？  Nà shì shéi?  — Who is that?
+- 我会说汉语。  Wǒ huì shuō Hànyǔ.  — I can speak Chinese.
 
 ## 5 · Quiz (1 min)
-1. **看望** — What does it mean?  (a) business  (b) to think, believe  (c) morning (a.m.)  (d) to visit
-2. **乐** — How is it pronounced?  (a) sēn  (b) me  (c) lè  (d) xǐ
-3. **xiào** — which one is it?  (a) 过  (b) 笑  (c) 三  (d) 从
-4. **经商** — How is it pronounced?  (a) yǐngzi  (b) chūguó  (c) jiànmiàn  (d) jīngshāng
-5. **笑话** — What does it mean?  (a) joke  (b) below, under  (c) son  (d) table
+1. **唱歌** — What does it mean?  (a) OK, alright  (b) to sing  (c) innate; inherent  (d) in front
+2. **期间** — How is it pronounced?  (a) hǎochī  (b) zěnme  (c) qījiān  (d) duōshao qián
+3. **xiàohua** — which one is it?  (a) 笑话  (b) 电话  (c) 真正  (d) 电子
+4. **玩** — How is it pronounced?  (a) wài  (b) zū  (c) wán  (d) xīng
+5. **话题** — What does it mean?  (a) approximately; left and right  (b) amazing  (c) topic  (d) therefore
 
-Answers: 1d 2c 3b 4d 5a
+Answers: 1b 2c 3a 4c 5c
